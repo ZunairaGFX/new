@@ -1,0 +1,26 @@
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+body {
+    margin: 0;
+    font-family: Arial sans-serif;
+}
+div {
+    background-color: #1c0404;
+    color: #36b966;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 2rem;
+}
+span {
+    color: #0a0b6c;
+    font-size: 1.5rem;
+}
+img {
+    margin: 20px;
+}
